@@ -1,5 +1,9 @@
 <?php
 
+// Send website form leads to the CRM (crm-connect/README.md). Never blocks the form or its email.
+require_once __DIR__ . '/../crm-connect/crm-connect.php';
+crm_connect_boot();
+
 if ($_SERVER["REQUEST_METHOD"] == "POST") {
     $error = array();
     require 'validate.php';

@@ -1,0 +1,3 @@
+# Queued leads and logs contain personal data. Never serve them over the web.
+Require all denied
+Deny from all

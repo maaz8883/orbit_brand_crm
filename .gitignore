@@ -11,3 +11,7 @@ publishingvalley.zip
 with_breif/
 *.zip
 error_log
+
+# CRM Connect queue/log (contain visitor data)
+crm-connect/storage/*
+!crm-connect/storage/.htaccess

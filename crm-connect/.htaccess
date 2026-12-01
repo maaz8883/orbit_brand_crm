@@ -1,0 +1,3 @@
+# Only included by PHP; nothing here is meant to be opened in a browser.
+Require all denied
+Deny from all
